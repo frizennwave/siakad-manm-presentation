@@ -55,8 +55,8 @@ Slide presentasi berbasis web untuk proyek **SIAKAD MA Nur Muhammad**, sistem in
 Tidak perlu instalasi atau proses build.
 
 ```bash
-git clone https://github.com/frizennwave/siakad-presentation.git
-cd siakad-presentation
+git clone https://github.com/frizennwave/siakad-manm-presentation.git
+cd siakad-manm-presentation
 ```
 
 Buka `index.html` di browser, atau jalankan server lokal:
@@ -72,7 +72,7 @@ python -m http.server 8000
 
 1. Buka **Settings → Pages**
 2. Pilih **Deploy from a branch**, branch `main`, folder `/ (root)`
-3. Presentasi tersedia di `https://frizennwave.github.io/siakad-presentation/`
+3. Presentasi tersedia di `https://frizennwave.github.io/siakad-manm-presentation/`
 
 ## 🛠️ Kustomisasi
 
